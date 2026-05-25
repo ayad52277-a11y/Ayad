@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>عيد مبارك مريومتي</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Cairo',sans-serif;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+    linear-gradient(rgba(0,0,0,.15),rgba(0,0,0,.15)),
+    url('https://images.unsplash.com/photo-1518895949257-7621c3c786d7?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    position:relative;
+}
+
+/* لمبات */
+body::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background-image:
+    radial-gradient(circle,#fff7 2px,transparent 3px);
+    background-size:60px 60px;
+    animation: glow 3s linear infinite;
+}
+
+@keyframes glow{
+    0%{opacity:.7;}
+    50%{opacity:1;}
+    100%{opacity:.7;}
+}
+
+/* الورود */
+.rose{
+    position:absolute;
+    width:180px;
+    filter:drop-shadow(0 10px 15px rgba(0,0,0,.25));
+}
+
+.rose.left{
+    left:40px;
+    bottom:40px;
+}
+
+.rose.right{
+    right:40px;
+    bottom:40px;
+    transform:scaleX(-1);
+}
+
+/* الموبايل */
+.phone{
+    width:340px;
+    height:690px;
+    background:#111;
+    border-radius:45px;
+    padding:14px;
+    position:relative;
+    box-shadow:0 25px 50px rgba(0,0,0,.45);
+}
+
+.screen{
+    width:100%;
+    height:100%;
+    border-radius:35px;
+    overflow:hidden;
+    position:relative;
+    background:
+    linear-gradient(180deg,#ffdbe7,#ffeef5);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:30px;
+}
+
+/* زخارف */
+.corner{
+    position:absolute;
+    width:100px;
+    opacity:.3;
+}
+
+.corner.top-left{
+    top:0;
+    left:0;
+}
+
+.corner.top-right{
+    top:0;
+    right:0;
+    transform:scaleX(-1);
+}
+
+.corner.bottom-left{
+    bottom:0;
+    left:0;
+    transform:scaleY(-1);
+}
+
+.corner.bottom-right{
+    bottom:0;
+    right:0;
+    transform:scale(-1);
+}
+
+/* الشاشة الأولى */
+#page1 h1{
+    font-size:52px;
+    color:#fff;
+    line-height:1.4;
+    text-shadow:0 5px 15px rgba(0,0,0,.25);
+    margin-bottom:20px;
+}
+
+#page1 p{
+    font-size:36px;
+    color:#7d1741;
+    font-weight:800;
+}
+
+/* الشاشة الثانية */
+#page2{
+    display:none;
+}
+
+#page2 h2{
+    color:#fff;
+    font-size:45px;
+    margin-bottom:20px;
+    text-shadow:0 5px 15px rgba(0,0,0,.25);
+}
+
+.text{
+    color:#333;
+    font-size:24px;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+.inputs{
+    display:flex;
+    gap:12px;
+    margin-bottom:30px;
+}
+
+.inputs input{
+    width:55px;
+    height:55px;
+    border:none;
+    border-radius:50%;
+    text-align:center;
+    font-size:26px;
+    background:#ffd0df;
+    color:#c2185b;
+    outline:none;
+    box-shadow:0 4px 10px rgba(255,105,180,.3);
+}
+
+button{
+    padding:14px 55px;
+    border:none;
+    border-radius:40px;
+    background:linear-gradient(180deg,#ff7eb3,#d94a8c);
+    color:#fff;
+    font-size:24px;
+    font-weight:800;
+    cursor:pointer;
+    box-shadow:0 8px 20px rgba(217,74,140,.4);
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* الرسالة النهائية */
+#final{
+    display:none;
+    color:#fff;
+    text-align:center;
+}
+
+#final h1{
+    font-size:58px;
+    line-height:1.5;
+    text-shadow:0 5px 20px rgba(0,0,0,.25);
+}
+
+#final p{
+    margin-top:25px;
+    color:#8d1248;
+    font-size:40px;
+    font-weight:800;
+}
+
+/* نجوم */
+.star{
+    position:absolute;
+    color:#ffd700;
+    animation: float 4s infinite ease-in-out;
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+</style>
+</head>
+<body>
+
+<img class="rose left" src="https://pngimg.com/d/rose_PNG669.png">
+<img class="rose right" src="https://pngimg.com/d/rose_PNG669.png">
+
+<div class="phone">
+
+<div class="screen">
+
+<!-- زخارف -->
+<img class="corner top-left" src="https://cdn-icons-png.flaticon.com/512/7794/7794209.png">
+<img class="corner top-right" src="https://cdn-icons-png.flaticon.com/512/7794/7794209.png">
+<img class="corner bottom-left" src="https://cdn-icons-png.flaticon.com/512/7794/7794209.png">
+<img class="corner bottom-right" src="https://cdn-icons-png.flaticon.com/512/7794/7794209.png">
+
+<!-- الصفحة الأولى -->
+<div id="page1">
+    <h1>
+        العيد يبدأ<br>
+        لما أشوف<br>
+        ضحكتك
+    </h1>
+
+    <p>مريومتي</p>
+</div>
+
+<!-- الصفحة الثانية -->
+<div id="page2">
+    <h2>
+        عيد مبارك<br>
+        مريومتي
+    </h2>
+
+    <div class="text">
+        ادخلي كلمة المرور السرية لرؤية<br>
+        مفاجأة العيد الخاصة بك ❤️
+    </div>
+
+    <div class="inputs">
+        <input maxlength="1" type="password">
+        <input maxlength="1" type="password">
+        <input maxlength="1" type="password">
+        <input maxlength="1" type="password">
+    </div>
+
+    <button onclick="checkPassword()">تأكيد</button>
+</div>
+
+<!-- الرسالة النهائية -->
+<div id="final">
+    <h1>
+        كل عام وأنتِ أجمل<br>
+        يا مريومتي ✨
+    </h1>
+
+    <p>
+        العيد أحلى بوجودك ❤️
+    </p>
+</div>
+
+</div>
+</div>
+
+<script>
+
+// بعد 3 ثواني يفتح شاشة الباسورد
+setTimeout(()=>{
+    document.getElementById("page1").style.display="none";
+    document.getElementById("page2").style.display="flex";
+    document.getElementById("page2").style.flexDirection="column";
+},3000);
+
+// تنقل تلقائي بين الخانات
+const inputs=document.querySelectorAll("input");
+
+inputs.forEach((input,index)=>{
+    input.addEventListener("input",()=>{
+        if(input.value.length===1 && index < inputs.length-1){
+            inputs[index+1].focus();
+        }
+    });
+});
+
+// الباسورد 2112
+function checkPassword(){
+
+    let password="";
+
+    inputs.forEach(input=>{
+        password += input.value;
+    });
+
+    if(password==="2112"){
+
+        document.getElementById("page2").style.display="none";
+        document.getElementById("final").style.display="block";
+
+    }else{
+
+        alert("الباسورد غلط 💔");
+
+    }
+}
+
+</script>
+
+</body>
+</html>
